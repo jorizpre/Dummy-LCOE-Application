@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from backend.logging_config import setup_logging; setup_logging\\(\\); from backend.database import init_db; init_db\\(\\)\")",
+      "Bash(pip install -r requirements.txt -q)",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"import ast; ast.parse\\(open\\(''frontend/app.py''\\).read\\(\\)\\); print\\(''Syntax OK''\\)\")"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database files (regenerated from seed data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables (contains local config)
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Streamlit
+.streamlit/
